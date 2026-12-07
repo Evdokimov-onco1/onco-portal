@@ -17127,17 +17127,17 @@
    {
     "id": "KR-RF-003",
     "title": "Рак предстательной железы",
-    "kr_id": "12_3",
+    "kr_id": "12_4",
     "module_ids": [
      "M54",
      "M55"
     ],
     "url": "https://cr.minzdrav.gov.ru/",
-    "year": "2021",
-    "review_by": "2023",
-    "status": "FORMALLY ACTIVE / EDUCATIONAL RED",
+    "year": "2026",
+    "review_by": "2028",
+    "status": "VERIFIED ACTIVE",
     "freeze_eligible": false,
-    "qa_note": "В публикации 2026 (дата обращения 15.03.2026) по-прежнему указан официальный preview-cr/12_3; новая 12_4/12_5 в целевом поиске не подтверждена. Дополнять RUSSCO/EAU/NCCN."
+    "qa_note": "Проверено 07.12.2026 по API Рубрикатора (apicr.minzdrav.gov.ru, GetJsonClinrecs/GetClinrec2): действующая редакция 12_4, размещена 20.10.2026, «Применяется»; прежняя 12_3 снята из списка действующих (архив). Источник: https://cr.minzdrav.gov.ru/preview-cr/12_4. Пересмотр не позднее 2028 (по году размещения)."
    },
    {
     "id": "KR-RF-004",
@@ -17200,16 +17200,16 @@
    {
     "id": "KR-RF-008",
     "title": "Рак желудка",
-    "kr_id": "574_1",
+    "kr_id": "574_3",
     "module_ids": [
      "M37"
     ],
     "url": "https://cr.minzdrav.gov.ru/",
-    "year": "2020",
-    "review_by": "2022",
-    "status": "FORMALLY ACTIVE / EDUCATIONAL RED",
+    "year": "2026",
+    "review_by": "2028",
+    "status": "VERIFIED ACTIVE",
     "freeze_eligible": false,
-    "qa_note": "Актуальный онкологический навигатор по-прежнему перечисляет 574_1. Новая 574_2 в целевом поиске не подтверждена. Для обучения обязательны RUSSCO 2025 + ESMO/NCCN и современные первичные исследования."
+    "qa_note": "Проверено 07.12.2026 по API Рубрикатора (apicr.minzdrav.gov.ru, GetJsonClinrecs/GetClinrec2): действующая редакция 574_3, размещена 02.11.2026, «Применяется»; прежняя 574_1 снята из списка действующих (архив). Источник: https://cr.minzdrav.gov.ru/preview-cr/574_3. Пересмотр не позднее 2028 (по году размещения)."
    },
    {
     "id": "KR-RF-009",
@@ -17340,16 +17340,16 @@
    {
     "id": "KR-RF-018",
     "title": "Базальноклеточный рак кожи",
-    "kr_id": "467_3",
+    "kr_id": "467_4",
     "module_ids": [
      "M46"
     ],
     "url": "https://cr.minzdrav.gov.ru/",
-    "year": "2024",
-    "review_by": "2026",
-    "status": "VERIFIED ACTIVE; CURRENT-YEAR REVIEW",
+    "year": "2026",
+    "review_by": "2028",
+    "status": "VERIFIED ACTIVE",
     "freeze_eligible": false,
-    "qa_note": "Текущий ID подтвержден реестром"
+    "qa_note": "Проверено 07.12.2026 по API Рубрикатора (apicr.minzdrav.gov.ru, GetJsonClinrecs/GetClinrec2): действующая редакция 467_4, размещена 30.11.2026, «Применяется»; прежняя 467_3 снята из списка действующих (архив). Источник: https://cr.minzdrav.gov.ru/preview-cr/467_4. Пересмотр не позднее 2028 (по году размещения)."
    },
    {
     "id": "KR-RF-019",
@@ -17452,16 +17452,16 @@
    {
     "id": "KR-RF-026",
     "title": "Рак мочевого пузыря",
-    "kr_id": "11_3",
+    "kr_id": "11_4",
     "module_ids": [
      "M26"
     ],
     "url": "https://cr.minzdrav.gov.ru/",
-    "year": "2023",
-    "review_by": "2025",
-    "status": "ACTIVE SOURCE FOUND; EDUCATIONAL-CURRENCY RED",
+    "year": "2026",
+    "review_by": "2028",
+    "status": "VERIFIED ACTIVE",
     "freeze_eligible": false,
-    "qa_note": "Полный ID 11_3 подтвержден. Редакция 2023, пересмотр не позднее 2025; для 2026 требуется поиск замены/дополнение актуальными RUSSCO/EAU."
+    "qa_note": "Проверено 07.12.2026 по API Рубрикатора (apicr.minzdrav.gov.ru, GetJsonClinrecs/GetClinrec2): действующая редакция 11_4, размещена 13.10.2026, «Применяется»; прежняя 11_3 снята из списка действующих (архив). Источник: https://cr.minzdrav.gov.ru/preview-cr/11_4. Пересмотр не позднее 2028 (по году размещения)."
    },
    {
     "id": "KR-RF-027",
@@ -17704,16 +17704,16 @@
    {
     "id": "KR-RF-044",
     "title": "Плоскоклеточный рак анального канала, анального края, перианальной кожи",
-    "kr_id": "555",
+    "kr_id": "555_3",
     "module_ids": [
      "M39"
     ],
     "url": "https://cr.minzdrav.gov.ru/",
-    "year": "2022",
-    "review_by": "2024",
-    "status": "ТРЕБУЕТ НОВОЙ РЕДАКЦИИ/ПРОВЕРКИ",
+    "year": "2025",
+    "review_by": "2027",
+    "status": "VERIFIED ACTIVE",
     "freeze_eligible": false,
-    "qa_note": "Найденная КР формально имеет пересмотр не позднее 2024; в 2026 не маркировать как актуальную без новой карточки Рубрикатора."
+    "qa_note": "Проверено 07.12.2026 по API Рубрикатора (apicr.minzdrav.gov.ru, GetJsonClinrecs/GetClinrec2): действующая редакция 555_3, размещена 27.05.2025, «Применяется»; прежняя 555 снята из списка действующих (архив). Источник: https://cr.minzdrav.gov.ru/preview-cr/555_3. Пересмотр не позднее 2027 (по году размещения)."
    }
   ],
   "books_guides": [
